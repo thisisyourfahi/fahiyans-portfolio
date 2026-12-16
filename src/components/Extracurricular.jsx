@@ -32,11 +32,11 @@ const Extracurricular = () => {
                     Extracurricular Activities
                 </h2>
 
-                <div className="relative space-y-6 border-l border-gray-700 pl-6">
+                <div className="relative space-y-6 border-l border-gray-300 dark:border-gray-700 pl-6">
                     {activities.map((activity, index) => (
                         <div
                             key={index}
-                            className="relative rounded-xl border border-gray-700
+                            className="relative rounded-xl border border-gray-300 dark:border-gray-700
                          bg-transparent p-6 transition-all duration-300
                          hover:border-blue-700
                          hover:shadow-[0_0_10px_rgba(29,78,216,0.6)]"
@@ -44,7 +44,7 @@ const Extracurricular = () => {
                             {/* Timeline dot */}
                             <span className="absolute -left-7.75 top-7 h-3 w-3
                                rounded-full border border-blue-700
-                               bg-black" />
+                               bg-background" />
 
                             <div className="flex flex-col gap-2 sm:flex-row
                               sm:items-start sm:justify-between">
@@ -59,14 +59,14 @@ const Extracurricular = () => {
                                 </div>
 
                                 {activity.period && (
-                                    <span className="text-sm text-gray-400">
+                                    <span className="text-sm text-gray-600 dark:text-gray-400">
                                         {activity.period}
                                     </span>
                                 )}
                             </div>
 
                             {activity.description && (
-                                <p className="mt-4 leading-relaxed text-gray-400">
+                                <p className="mt-4 leading-relaxed text-gray-600 dark:text-gray-400">
                                     {activity.description}
                                 </p>
                             )}

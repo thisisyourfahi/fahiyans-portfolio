@@ -4,7 +4,7 @@ import React from "react";
 
 const Header = () => {
     return (
-        <header className="relative w-full overflow-hidden bg-white">
+        <header className="relative w-full overflow-hidden bg-background">
             {/* Name */}
             <div className="relative z-10 pt-20">
                 <h1
@@ -14,12 +14,12 @@ const Header = () => {
                     <span
                         className="text-transparent"
                         style={{
-                            WebkitTextStroke: "2px #252525",
+                            WebkitTextStroke: "2px var(--foreground)",
                         }}
                     >
                         FAHIYAN
                     </span>{" "}
-                    <span className="text-[#252525]">
+                    <span className="text-foreground">
                         SHAH
                     </span>
                 </h1>

@@ -1,8 +1,9 @@
 import React from 'react';
+import ThemeToggle from './ThemeToggle';
 
 const Navbar = () => {
     return (
-        <div className='flex justify-between' style={{ fontFamily: "var(--font-space-grotesk)" }}>
+        <div className='flex items-center justify-between' style={{ fontFamily: "var(--font-space-grotesk)" }}>
             <a className='hover:text-blue-700 hover:underline' href='https://www.facebook.com/thisisyourfahi1/'>
                 Fahiyan Shah
             </a>
@@ -26,6 +27,7 @@ const Navbar = () => {
                     </a>
                 </li>
             </ul>
+            <ThemeToggle />
         </div>
     );
 };

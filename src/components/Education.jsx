@@ -10,7 +10,7 @@ const Education = () => {
                 <div className="grid gap-6 md:grid-cols-2 ">
                     {/* Undergraduate */}
                     <div className="border rounded-xl p-6 hover:border-blue-700 hover:shadow-[0_0_10px_rgba(29,78,216,0.6)] transition-all duration-300 ease-in-out">
-                        <span className="text-sm text-gray-500">
+                        <span className="text-sm text-gray-500 dark:text-gray-400">
                             2024 - 2027
                         </span>
 
@@ -18,12 +18,12 @@ const Education = () => {
                             B.Sc. in Computer Science & Engineering (CSE)
                         </h3>
 
-                        <p className="mt-2 text-gray-600">
+                        <p className="mt-2 text-gray-600 dark:text-gray-300">
                             Metropolitan University, Sylhet
                         </p>
 
                         <div className="mt-5 border-t pt-4">
-                            <p className="text-sm text-gray-500">
+                            <p className="text-sm text-gray-500 dark:text-gray-400">
                                 Current CGPA
                             </p>
                             <p className="text-lg font-semibold">
@@ -34,7 +34,7 @@ const Education = () => {
 
                     {/* HSC */}
                     <div className="border rounded-xl p-6 hover:border-blue-700 hover:shadow-[0_0_10px_rgba(29,78,216,0.6)] transition-all duration-300 ease-in-out">
-                        <span className="text-sm text-gray-500">
+                        <span className="text-sm text-gray-500 dark:text-gray-400">
                             2022
                         </span>
 
@@ -42,7 +42,7 @@ const Education = () => {
                             Higher Secondary <br /> Certificate (HSC)
                         </h3>
 
-                        <p className="mt-2 text-gray-600">
+                        <p className="mt-2 text-gray-600 dark:text-gray-300">
                             Sylhet Govt. College, Sylhet
                         </p>
 
@@ -60,7 +60,7 @@ const Education = () => {
                         </div> */}
 
                         <div className="mt-5 border-t pt-4">
-                            <p className="text-sm text-gray-500">
+                            <p className="text-sm text-gray-500 dark:text-gray-400">
                                 GPA
                             </p>
                             <p className="text-lg font-semibold">
