@@ -25,7 +25,7 @@ const Skills = () => {
                                     <div
                                         key={skill}
                                         className="
-                                            rounded-lg border border-gray-700
+                                            rounded-lg border border-gray-300 dark:border-gray-700
                                             px-4 py-2
                                             transition-all duration-300 ease-in-out
                                             hover:border-blue-700

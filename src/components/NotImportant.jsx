@@ -39,7 +39,7 @@ const NotImportant = () => {
                 <h2 className="mb-2 text-3xl font-bold">
                     Not Important
                 </h2>
-                <p className="text-gray-500">
+                <p className="text-gray-500 dark:text-gray-400">
                     A collection of things that have absolutely
                     nothing to do with my CV.
                 </p>
@@ -47,7 +47,7 @@ const NotImportant = () => {
 
             {/* List of things */}
             <div>
-                <div className="divide-y divide-gray-700">
+                <div className="divide-y divide-gray-300 dark:divide-gray-700">
                     {things.map((thing) => (
                         <div
                             key={thing.number}
@@ -57,7 +57,7 @@ const NotImportant = () => {
                         >
                             {/* Number */}
                             <span
-                                className="text-2xl font-bold text-gray-600
+                                className="text-2xl font-bold text-gray-400 dark:text-gray-600
                            transition-colors duration-300
                            group-hover:text-blue-700"
                             >
@@ -74,7 +74,7 @@ const NotImportant = () => {
                                     {thing.title}
                                 </h3>
 
-                                <p className="max-w-2xl leading-relaxed text-gray-400">
+                                <p className="max-w-2xl leading-relaxed text-gray-600 dark:text-gray-400">
                                     {thing.description}
                                 </p>
                             </div>
