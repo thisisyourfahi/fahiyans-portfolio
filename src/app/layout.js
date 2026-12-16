@@ -33,10 +33,13 @@ export default function RootLayout({ children }) {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="min-h-full flex flex-col">
-        <main className="container p-4 mx-auto">
-          <Navbar />
-          {children}
-        </main>
+        {/* Sticky, full-width bar: translucent + blurred so content scrolls softly behind it */}
+        <header className="sticky top-0 z-50 border-b border-gray-300/60 bg-background/70 backdrop-blur-md dark:border-gray-700/60">
+          <div className="container mx-auto px-4 py-3">
+            <Navbar />
+          </div>
+        </header>
+        <main className="container p-4 mx-auto">{children}</main>
       </body>
     </html>
   );
