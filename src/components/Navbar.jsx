@@ -7,9 +7,9 @@ import navLinks from './navLinks';
 const Navbar = () => {
     return (
         <nav className='relative flex items-center justify-between gap-4'>
-            <a className='whitespace-nowrap hover:text-blue-700 hover:underline' href='https://www.facebook.com/thisisyourfahi1/'>
+            <Link className='whitespace-nowrap hover:text-blue-700 hover:underline' href="/">
                 Fahiyan Shah
-            </a>
+            </Link>
 
             {/* Desktop links */}
             <ul className='hidden gap-10 md:flex'>
