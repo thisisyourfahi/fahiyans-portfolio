@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import ThemeToggle from './ThemeToggle';
 
 const Navbar = () => {
@@ -9,22 +10,24 @@ const Navbar = () => {
             </a>
             <ul className='flex gap-10'>
                 <li className='hover:text-blue-700 hover:underline'>
-                    <a href='#education'>
+                    <Link href='/#education'>
                         Education
-                    </a>
+                    </Link>
                 </li>
                 <li className='hover:text-blue-700 hover:underline'>
-                    <a href="#skills">
+                    <Link href='/#skills'>
                         Skills
-                    </a>
+                    </Link>
                 </li>
                 <li className='hover:text-blue-700 hover:underline'>
-                    Projects
+                    <Link href='/projects'>
+                        Projects
+                    </Link>
                 </li>
                 <li className='hover:text-blue-700 hover:underline'>
-                    <a href='#extracurricular'>
+                    <Link href='/#extracurricular'>
                         Extracurricular activities
-                    </a>
+                    </Link>
                 </li>
             </ul>
             <ThemeToggle />
