@@ -7,6 +7,7 @@
   --background: #ffffff;
   --foreground: #171717;
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* keep anchor targets clear of the sticky navbar */
   color-scheme: light;
 }
 
@@ -19,12 +20,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-space-grotesk), Arial, Helvetica, sans-serif;
 }

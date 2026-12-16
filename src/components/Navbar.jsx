@@ -1,34 +1,30 @@
 import React from 'react';
+import Link from 'next/link';
 import ThemeToggle from './ThemeToggle';
+import MobileMenu from './MobileMenu';
+import navLinks from './navLinks';
 
 const Navbar = () => {
     return (
-        <div className='flex items-center justify-between' style={{ fontFamily: "var(--font-space-grotesk)" }}>
-            <a className='hover:text-blue-700 hover:underline' href='https://www.facebook.com/thisisyourfahi1/'>
+        <nav className='relative flex items-center justify-between gap-4'>
+            <Link className='whitespace-nowrap hover:text-blue-700 hover:underline' href="/">
                 Fahiyan Shah
-            </a>
-            <ul className='flex gap-10'>
-                <li className='hover:text-blue-700 hover:underline'>
-                    <a href='#education'>
-                        Education
-                    </a>
-                </li>
-                <li className='hover:text-blue-700 hover:underline'>
-                    <a href="#skills">
-                        Skills
-                    </a>
-                </li>
-                <li className='hover:text-blue-700 hover:underline'>
-                    Projects
-                </li>
-                <li className='hover:text-blue-700 hover:underline'>
-                    <a href='#extracurricular'>
-                        Extracurricular activities
-                    </a>
-                </li>
+            </Link>
+
+            {/* Desktop links */}
+            <ul className='hidden gap-10 md:flex'>
+                {navLinks.map((link) => (
+                    <li key={link.href} className='hover:text-blue-700 hover:underline'>
+                        <Link href={link.href}>{link.label}</Link>
+                    </li>
+                ))}
             </ul>
-            <ThemeToggle />
-        </div>
+
+            <div className='flex items-center gap-2'>
+                <ThemeToggle />
+                <MobileMenu />
+            </div>
+        </nav>
     );
 };
 

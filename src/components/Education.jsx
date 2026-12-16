@@ -3,7 +3,7 @@ import React from "react";
 
 const Education = () => {
     return (
-        <section id="education" className="py-20 px-6" style={{ fontFamily: "var(--font-space-grotesk)" }}>
+        <section id="education" className="py-20 px-6">
             <div className="max-w-4xl mx-auto">
                 <h2 className="text-3xl font-bold mb-10">Education</h2>
 
@@ -45,19 +45,6 @@ const Education = () => {
                         <p className="mt-2 text-gray-600 dark:text-gray-300">
                             Sylhet Govt. College, Sylhet
                         </p>
-
-                        {/* <div className="mt-5 border-t pt-4 space-y-2">
-                            <p>
-                                <span className="text-gray-500">Department: </span>
-                                Science
-                            </p>
-                            <p>
-                                <span className="text-gray-500">GPA</span>
-                                <p className="text-lg font-semibold">
-                                    5.00 &apos;(Science)
-                                </p>
-                            </p>
-                        </div> */}
 
                         <div className="mt-5 border-t pt-4">
                             <p className="text-sm text-gray-500 dark:text-gray-400">
