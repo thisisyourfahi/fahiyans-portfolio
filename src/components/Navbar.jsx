@@ -6,7 +6,7 @@ import navLinks from './navLinks';
 
 const Navbar = () => {
     return (
-        <nav className='relative flex items-center justify-between gap-4' style={{ fontFamily: "var(--font-space-grotesk)" }}>
+        <nav className='relative flex items-center justify-between gap-4'>
             <a className='whitespace-nowrap hover:text-blue-700 hover:underline' href='https://www.facebook.com/thisisyourfahi1/'>
                 Fahiyan Shah
             </a>

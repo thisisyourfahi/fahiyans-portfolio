@@ -8,10 +8,7 @@ export const metadata = {
 
 export default function ProjectsPage() {
     return (
-        <section
-            className="px-6 py-20"
-            style={{ fontFamily: "var(--font-space-grotesk)" }}
-        >
+        <section className="px-6 py-20">
             <div className="mx-auto max-w-4xl">
                 <h1 className="mb-3 text-3xl font-bold">Projects</h1>
                 <p className="mb-10 text-gray-600 dark:text-gray-400">

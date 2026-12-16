@@ -6,7 +6,7 @@ const things = [
         number: "01",
         title: "Tuition",
         description:
-            "Currently maintaing three tuitions, to be precise. On average, I earn $1 per hour. Not exactly getting rich, am I?",
+            "Currently maintaining three tuitions, to be precise. On average, I earn $1 per hour. Not exactly getting rich, am I?",
     },
     {
         number: "02",
@@ -31,7 +31,7 @@ const things = [
 const NotImportant = () => {
     return (
         <section
-            className="mx-auto max-w-4xl py-20"
+            className="mx-auto max-w-4xl px-6 py-20"
             id="not-important"
         >
             {/* Section heading */}

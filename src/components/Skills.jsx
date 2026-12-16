@@ -9,7 +9,7 @@ const Skills = () => {
     };
 
     return (
-        <section id="skills" className="py-20 px-6" style={{ fontFamily: "var(--font-space-grotesk)" }}>
+        <section id="skills" className="py-20 px-6">
             <div className="max-w-4xl mx-auto">
                 <h2 className="mb-10 text-3xl font-bold">Tech Stack</h2>
 

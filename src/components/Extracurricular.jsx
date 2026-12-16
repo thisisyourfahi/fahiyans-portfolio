@@ -20,7 +20,7 @@ const activities = [
         role: "Blood Management Coordinator",
         organization: "Red Blood",
         period: "2022 - 2023",
-        description: "Condcuted vairous social awareness event regarding blood donation",
+        description: "Conducted various social awareness events regarding blood donation.",
     },
 ];
 

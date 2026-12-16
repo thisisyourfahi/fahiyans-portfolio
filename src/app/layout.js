@@ -1,16 +1,6 @@
-import { Geist, Geist_Mono, League_Spartan, Space_Grotesk } from "next/font/google";
+import { League_Spartan, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 const leagueSpartan = League_Spartan({
   subsets: ["latin"],
@@ -37,13 +27,13 @@ export default function RootLayout({ children }) {
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} ${spaceGrotesk.variable} ${leagueSpartan.variable} h-full antialiased`}
+      className={`${spaceGrotesk.variable} ${leagueSpartan.variable} h-full antialiased`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="min-h-full flex flex-col">
-        <main className="container border p-4 mx-auto">
+        <main className="container p-4 mx-auto">
           <Navbar />
           {children}
         </main>
