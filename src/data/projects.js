@@ -19,7 +19,7 @@ const projects = [
             "REST API and server actions with Zod validation, plus a logged-in dashboard and dark/light mode.",
             "Documented with a full Software Requirements Specification.",
         ],
-        live: null,
+        live: "https://muarchive.netlify.app/",
         github: "https://github.com/fah20im04/Metro-Archive",
     },
     {
