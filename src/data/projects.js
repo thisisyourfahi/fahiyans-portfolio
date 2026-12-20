@@ -26,7 +26,7 @@ const projects = [
         slug: "mu-whatsleft",
         title: "MU What's Left",
         tagline: "A public deadline board for university batches.",
-        image: null,
+        image: "/projects/mu-whatsleft.webp",
         tags: ["Next.js", "TypeScript", "MongoDB", "Better Auth", "Tailwind CSS", "Vercel"],
         bullets: [
             "One public board per batch and semester, showing every pending task in deadline order with live countdowns.",
