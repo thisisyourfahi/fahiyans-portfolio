@@ -1,5 +1,7 @@
 # Fahiyan Shah Chand: Portfolio
 
+**Live site: [fahiyans-portfolio.vercel.app](https://fahiyans-portfolio.vercel.app)**
+
 Personal portfolio built with Next.js. A single home page (about, education, skills, activities) plus a `/projects` page with cards for selected GitHub repos.
 
 ## Features
@@ -60,4 +62,4 @@ src/
 
 ## Deployment
 
-Deploys on [Vercel](https://vercel.com) with the default Next.js settings. No environment variables are needed. Import the repo, keep the defaults and deploy. The production branch is `main`.
+Live at [fahiyans-portfolio.vercel.app](https://fahiyans-portfolio.vercel.app). Deploys on [Vercel](https://vercel.com) with the default Next.js settings. No environment variables are needed. Import the repo, keep the defaults and deploy. The production branch is `main`.
