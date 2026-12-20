@@ -7,6 +7,22 @@
 
 const projects = [
     {
+        slug: "metro-archive",
+        title: "CampusVault (Metro Archive)",
+        tagline: "A university resource hub for notes, past papers and faculty reviews.",
+        image: null,
+        tags: ["Next.js", "TypeScript", "MongoDB", "Mongoose", "Tailwind CSS", "Zod"],
+        bullets: [
+            "Web course project built with a team of three.",
+            "Register and log in with your university ID, with JWT session cookies and bcrypt-hashed passwords.",
+            "Browse, search and upvote faculty (one vote per user), with admin-only add, edit and delete.",
+            "REST API and server actions with Zod validation, plus a logged-in dashboard and dark/light mode.",
+            "Documented with a full Software Requirements Specification.",
+        ],
+        live: null,
+        github: "https://github.com/fah20im04/Metro-Archive",
+    },
+    {
         slug: "mu-whatsleft",
         title: "MU What's Left",
         tagline: "A public deadline board for university batches.",
