@@ -8,7 +8,7 @@
 const projects = [
     {
         slug: "metro-archive",
-        title: "CampusVault (Metro Archive)",
+        title: "MUArchive",
         tagline: "A university resource hub for notes, past papers and faculty reviews.",
         image: "/projects/metro-archive.webp",
         tags: ["Next.js", "TypeScript", "MongoDB", "Mongoose", "Tailwind CSS", "Zod"],
