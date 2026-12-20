@@ -13,7 +13,7 @@ const projects = [
         image: "/projects/metro-archive.webp",
         tags: ["Next.js", "TypeScript", "MongoDB", "Mongoose", "Tailwind CSS", "Zod"],
         bullets: [
-            "Web course project built with a team of three.",
+            "Web course project built with a team of two.",
             "Register and log in with your university ID, with JWT session cookies and bcrypt-hashed passwords.",
             "Browse, search and upvote faculty (one vote per user), with admin-only add, edit and delete.",
             "REST API and server actions with Zod validation, plus a logged-in dashboard and dark/light mode.",
